@@ -81,11 +81,6 @@ hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
-file = "mods/analog-airwaves.pw.toml"
-hash = "883d67a94ceac4f7995ce3dc3df0f3072994d03187a5e19f66aec361f892ba5c"
-metafile = true
-
-[[files]]
 file = "mods/analog-audio.pw.toml"
 hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
 metafile = true
@@ -1238,6 +1233,21 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "e4efc28887c36a87252fe73c4cb57984fae5dd38fde442135ab6e0254de2bc25"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "da9afeb63e1fdb74805693192906ee08604f21aabc2eb26497b397c90d0dc5c6"
 metafile = true
 
 [[files]]
