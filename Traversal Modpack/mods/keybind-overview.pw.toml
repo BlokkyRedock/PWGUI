@@ -1,0 +1,13 @@
+name = "Keybind Overview (KBO)"
+filename = "keybind_overview-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ctYKtFLB/versions/iM9rEp12/keybind_overview-1.0.0.jar"
+hash-format = "sha512"
+hash = "22fa35ee6386542850d41535f3713308b15fd4efb6892754d7f3bbd6fffd4e0b5cc4da2c1c703af6a80841749000993ed5098fa11128d206bc722e943f9bd49a"
+
+[update]
+[update.modrinth]
+mod-id = "ctYKtFLB"
+version = "iM9rEp12"

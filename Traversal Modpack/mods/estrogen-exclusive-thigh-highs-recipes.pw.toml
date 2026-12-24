@@ -1,0 +1,13 @@
+name = "Estrogen Exclusive Thigh Highs Recipes"
+filename = "estrogen-exclusive-thigh-highs-recipes-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T0uGr4Rm/versions/Kkc9goW5/estrogen-exclusive-thigh-highs-recipes-1.1.0.jar"
+hash-format = "sha512"
+hash = "72a10f064c6910a96ff59a751a154d12f2c428be1ce9e28d12b6a74cc93abd495d5bf334ef80db5b8cfcb839684174aed9c68f4b85fbbf2db6425a6f76b9d782"
+
+[update]
+[update.modrinth]
+mod-id = "T0uGr4Rm"
+version = "Kkc9goW5"

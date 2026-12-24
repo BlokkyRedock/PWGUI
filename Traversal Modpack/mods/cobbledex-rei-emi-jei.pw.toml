@@ -1,0 +1,13 @@
+name = "Cobblemon Info for REI / JEI / EMI"
+filename = "cobbledex-rei-emi-jei-neoforge-2.32.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qekxLrOP/versions/Oa7zLZUQ/cobbledex-rei-emi-jei-neoforge-2.32.18.jar"
+hash-format = "sha512"
+hash = "dd4e6027a8d93854c41ac165d12727de8d0462450739ae74ef4a16969682b8582252ecacc66ada540313b4887f5eb151ef899c928f1bc84e1987d3860e99cb46"
+
+[update]
+[update.modrinth]
+mod-id = "qekxLrOP"
+version = "Oa7zLZUQ"

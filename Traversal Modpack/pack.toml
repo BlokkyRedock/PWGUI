@@ -1,0 +1,16 @@
+name = "Traversal Redock"
+author = "Ivvelis"
+version = "2.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fd7a64f3c78699d0f839c3799a6c771b2e3e7040e7909a41a2216e7340487cf4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[options]
+acceptable-game-versions = []

@@ -1,0 +1,13 @@
+name = "5555ff-lib"
+filename = "lib-5555ff-v1.0.2+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lr1LVAwO/versions/8BX1VYPH/lib-5555ff-v1.0.2%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "e1c53fffe6bbd41391e16251452995fd59da039cfb048a42c2397c7049e2bd6da7f3f25d6509795567b2c462bfc732afddc2381c1b631e766bf6e1c0ca8aa0fd"
+
+[update]
+[update.modrinth]
+mod-id = "Lr1LVAwO"
+version = "8BX1VYPH"

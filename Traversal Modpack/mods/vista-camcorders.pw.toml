@@ -1,0 +1,13 @@
+name = "Vista Camcorders"
+filename = "vista-camcorders-neoforge-0.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q3QxEDEp/versions/bAxYSmWh/vista-camcorders-neoforge-0.1.6.jar"
+hash-format = "sha512"
+hash = "eac5688b096defcb21b0fe323bdb3940ab4d27115705c82a6695684394e7903853a42a8579a87d34c1263768041926b57f98ba73797a88cdeace0a63d1df7ca5"
+
+[update]
+[update.modrinth]
+mod-id = "Q3QxEDEp"
+version = "bAxYSmWh"

@@ -1,0 +1,13 @@
+name = "Only Excavators"
+filename = "onlyexcavators-1.21.1-1.0..jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xkayuCFC/versions/gUixiyMG/onlyexcavators-1.21.1-1.0..jar"
+hash-format = "sha512"
+hash = "6ec0bc2e4b589aae2b1ef3a103455e4831551d92f4f4e13b3e0e21ba4abf9c1b317d5a617be120ca42d81d591d93c78baf42c1a6c4fc483daa13b4940347e70a"
+
+[update]
+[update.modrinth]
+mod-id = "xkayuCFC"
+version = "gUixiyMG"

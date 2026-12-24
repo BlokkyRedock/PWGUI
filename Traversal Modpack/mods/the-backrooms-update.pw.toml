@@ -1,0 +1,13 @@
+name = "The Backrooms Update"
+filename = "backrooms-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eEGSRZhq/versions/B3HCcecM/backrooms-2.0.0.jar"
+hash-format = "sha512"
+hash = "4944a3e3069b754c3f086a90d5f86e6c1cf5e726792d1304617a82c2f2b129a19fe24925793aa0c3ae5b28bb66a5df56d5cc18ee594a99098ff35bbb850adcb8"
+
+[update]
+[update.modrinth]
+mod-id = "eEGSRZhq"
+version = "B3HCcecM"

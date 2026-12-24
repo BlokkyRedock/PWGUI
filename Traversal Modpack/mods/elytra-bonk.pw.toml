@@ -1,0 +1,13 @@
+name = "Elytra Bonk"
+filename = "elytra-bonk-neoforge-1.0.1+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NnnM5ni4/versions/ZijODs6S/elytra-bonk-neoforge-1.0.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "ac36ac6b2fa50672e71ae81d19ffdcfc583ae19384ff8ee00519a80cd1cf4fac47549cb9ce5eca296ea97ee7ec16c16c5c62bb85c5e6389bad13a099ee4e4dfb"
+
+[update]
+[update.modrinth]
+mod-id = "NnnM5ni4"
+version = "ZijODs6S"

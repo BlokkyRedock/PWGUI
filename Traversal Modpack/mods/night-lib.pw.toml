@@ -1,0 +1,13 @@
+name = "Night Lib"
+filename = "NightLib-Neoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cXKiLnU2/versions/68vgGwoA/NightLib-Neoforge-1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "efab32b80e3076f152a4f9541ce7681dfd8c7fa26dfa5809f70d77cd7525cb915e237a4fcc807620889fd03bad1365c7823063820f3cc21a5bdf0f75b5a2c045"
+
+[update]
+[update.modrinth]
+mod-id = "cXKiLnU2"
+version = "68vgGwoA"

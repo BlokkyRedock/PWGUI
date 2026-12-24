@@ -1,0 +1,13 @@
+name = "Beautiful Campfires"
+filename = "beautifulcampfires-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5rSUyK0f/versions/sl3dGA7G/beautifulcampfires-neoforge-1.21.1-1.0.2.jar"
+hash-format = "sha512"
+hash = "2588d073b045b0523dba3a4a8cec55223cc42f94960c3935dc33d3126b798eda385de50b71e88e7d8450e223cbad33cd7a012b22075a1c553a8a45ff4f6dc8a3"
+
+[update]
+[update.modrinth]
+mod-id = "5rSUyK0f"
+version = "sl3dGA7G"

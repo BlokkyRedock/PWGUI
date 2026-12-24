@@ -1,0 +1,13 @@
+name = "Horsing Around"
+filename = "horsing-around-neoforge-0.8.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lc7S9t3K/versions/fWqMMXvB/horsing-around-neoforge-0.8.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "58205b4eeb860e3bcf501650fbc7438815587d920e9e3c3958ea445d9684f125655c5d4fa95f3cec9d518547ac4591c39e4cd043ff56c0b882d376ca46d7f269"
+
+[update]
+[update.modrinth]
+mod-id = "Lc7S9t3K"
+version = "fWqMMXvB"
