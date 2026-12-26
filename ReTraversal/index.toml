@@ -391,6 +391,11 @@ hash = "9ae835550d113663b527b6ba934dd7d758d8e0a93c68bb44d84eb1ef1be69159"
 metafile = true
 
 [[files]]
+file = "mods/coroutil.pw.toml"
+hash = "d901f874a1e09747b8d0d072c38c426eceead1f29c8ba36680f8f0082996b152"
+metafile = true
+
+[[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
 hash = "1037ac6a92d34495262aaae74054f8530cd953beaef6b36738ff19b3cca08c38"
 metafile = true
@@ -548,6 +553,11 @@ metafile = true
 [[files]]
 file = "mods/dis-enchanting-table.pw.toml"
 hash = "d71851407e388787d67281a0564f357bd6384316fa1e4c1984ac6c549acba68d"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "adc90a0ef6ab75eff2415fc3e494278e020bebebbaef7d294f8becc5e19245ac"
 metafile = true
 
 [[files]]
@@ -1401,6 +1411,11 @@ hash = "6910872a2662cdc05acd0c3fb435855fe171c69629b68b2e72f69695e2428d4b"
 metafile = true
 
 [[files]]
+file = "mods/what-are-they-up-to.pw.toml"
+hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
+metafile = true
+
+[[files]]
 file = "mods/wwoo.pw.toml"
 hash = "68b74b23a76eaf8a5ed82524b581a69caed0a0139176f01c437c9b3fb0dc094e"
 metafile = true
@@ -1476,21 +1491,31 @@ hash = "1e34347e78a18e3d1b25969a841d78ea61ab4380cc1bb87899b0ad5ab0b7e788"
 metafile = true
 
 [[files]]
+file = "resourcepacks/immersive-ui-watut.pw.toml"
+hash = "abda19214858dcc87eee9d577b053327a82986e69f8e424b4891a2b8808eb371"
+metafile = true
+
+[[files]]
+file = "resourcepacks/shrimps-immersive-interfaces.pw.toml"
+hash = "a68aab75f0fcd48ede3065395e8315b4f4219bf36f4eb14d5a8fd73f56fade3c"
+metafile = true
+
+[[files]]
 file = "resourcepacks/soft-weather.pw.toml"
 hash = "7dcf9553a59aa568bae4dc3fee273250360c582214eaf6709af838a38567f489"
 metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "0d32bfe86e50ee8f5533cf53f1f1a3597f34df2ae2408b120f96bc4bbc723706"
+hash = "9998a1c37cd4be6cd77f81184d79fb726fd507700d5d15f030da4ce6bdd67c0e"
 metafile = true
 
 [[files]]
 file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
-hash = "8060f21acc11714131339d8b1503cbfe4408785d902c276f693681c7b5d14e16"
+hash = "f8af1feb0a3b6bbd03d1f7fc564861d4c54d0e46d80f92479d52db43ab0003cf"
 metafile = true
 
 [[files]]
 file = "shaderpacks/photon-shader.pw.toml"
-hash = "3dd66fbe29d1f5e00305e2851666de8b359584fa48c787736e233fe56ccb6992"
+hash = "b6efdf2fc953d544530424ce279a0feb78248e0c365e464ec8bb5803278fa71a"
 metafile = true
