@@ -1,0 +1,13 @@
+name = "Modded Gateways"
+filename = "modded_gateways-1.21.1-1.0.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1890ac0161eba71574f4330f71b663c1d37dcfe2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9090635
+project-id = 1234541

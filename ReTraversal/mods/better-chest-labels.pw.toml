@@ -1,0 +1,13 @@
+name = "Better Chest Labels"
+filename = "Better-Chest-Labels-Neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a652b7fc08f4a583bb51d63de9a2598ae9eed53"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9811665
+project-id = 1830609
