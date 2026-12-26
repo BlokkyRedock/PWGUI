@@ -1,0 +1,13 @@
+name = "Minimap Shapes Core"
+filename = "minimapshapes_core-0.1.0+neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "44514fd3fb4097e21319aa8e3187c50ed4e39a9d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9063631
+project-id = 1727284
