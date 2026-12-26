@@ -81,11 +81,6 @@ hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
-file = "mods/analog-audio.pw.toml"
-hash = "3caeedb410273feeb89f698736496094bd80a32fa37d5e17e5211d86f314c91a"
-metafile = true
-
-[[files]]
 file = "mods/animal-armor-trims.pw.toml"
 hash = "84db28b3b943db1569b4e65f2fa63ba9a6963e4f8f5887f5321eca4be7faa09a"
 metafile = true
