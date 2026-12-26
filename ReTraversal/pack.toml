@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.0.1"
-description = "sophisticated additions"
+version = "2.0.3"
+description = "curseforge fix 2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f759fc5b7b0982ed87e1edc436dd5b7a188b1aff1c2bda08f4e75151cca51d94"
+hash = "4fea36cb6e3e4f5393be3ae689d7ccdeb66260fe352248d1f4c593f0e06652bf"
 
 [versions]
 minecraft = "1.21.1"
