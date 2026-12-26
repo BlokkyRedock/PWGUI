@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.1"
+version = "2.2"
 description = "Final? touches"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6c95b2ca636369b49db103fd2a6d9921badd6f0a61c3b88869d847feabd6a8c9"
+hash = "f8acc44377a7f0c77fd94df7e3c3dc9d8759b59fa5c8d05a3271e5c744abc25e"
 
 [versions]
 minecraft = "1.21.1"
