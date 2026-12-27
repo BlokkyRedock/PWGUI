@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.3.1"
-description = "Utility belt"
+version = "2.4"
+description = "terraingen upgrade?"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e5210df6bb71c3094039a0c3c769702eab750ae50df6e7be511b379b2c5e7743"
+hash = "9f36e7b69b6c1f08f0b6a4c4b8b8403f4d1c5fe0f6b35f669d08bdd9ab8f8887"
 
 [versions]
 minecraft = "1.21.1"
