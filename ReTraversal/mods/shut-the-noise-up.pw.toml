@@ -1,0 +1,13 @@
+name = "Shut The Noise Up!"
+filename = "shut_the_noise_up-neoforge-1.21.1-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mzc2vHe7/versions/y4idwcop/shut_the_noise_up-neoforge-1.21.1-1.0.2.jar"
+hash-format = "sha512"
+hash = "4e00c9c12903695f5afb12b6060f94fe6cea54716ed4603a028111b51cb8fdc8babb7768771df9d318edd66c75e6f7bf14b21254f45dc46ddaf1177c98d67fa4"
+
+[update]
+[update.modrinth]
+mod-id = "Mzc2vHe7"
+version = "y4idwcop"

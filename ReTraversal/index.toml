@@ -1201,6 +1201,11 @@ hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
 metafile = true
 
 [[files]]
+file = "mods/shut-the-noise-up.pw.toml"
+hash = "8ec636951d05c182b4197b4972f19ae817ed871142afb2701981655c9a3ea051"
+metafile = true
+
+[[files]]
 file = "mods/simple-radio.pw.toml"
 hash = "70f1224ac5fa901ea0d6466d096e80b310c3d1915bb4983e37189e89836de321"
 metafile = true
