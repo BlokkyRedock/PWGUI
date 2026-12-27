@@ -1,0 +1,13 @@
+name = "Cobblemon x Still Life Compatibility"
+filename = "Cobblemon_x_Still_Life_Compatibility_1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uISSon5K/versions/OTbydHa4/Cobblemon_x_Still_Life_Compatibility_1.5.jar"
+hash-format = "sha512"
+hash = "787daae931102d1402235d4a5ac6586d7bdaa88f2bd59dcec167d1b1fe598d482011abd102c5fcf4a37c759b400cb20c65e850c7c9b85bcb6b0198aea3754d38"
+
+[update]
+[update.modrinth]
+mod-id = "uISSon5K"
+version = "OTbydHa4"

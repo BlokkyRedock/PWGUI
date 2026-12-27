@@ -316,6 +316,11 @@ hash = "8e982dc933d99540aed720fc4f4402d4d6cb00a37aad69c4098e04a7dd045822"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-x-still-life-compatibility.pw.toml"
+hash = "ead8ceda48147012ae5bcee23c4291af4fa88c18436e9271f70941e6c1675317"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon.pw.toml"
 hash = "63338ce7e20f31e1aef44bf82ea0377dc66ae2dfc5724ad4617e5212e09235e0"
 metafile = true
@@ -876,8 +881,18 @@ hash = "1b7b71907887e49c6e8d330308e15cb3945b3474b96059175a2c86af54de2cb5"
 metafile = true
 
 [[files]]
+file = "mods/life-in-the-wilderness.pw.toml"
+hash = "3bdf93272be6b959dd0133b7bd52a276106b0af7ea723cda1082541e7f98dcfb"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
+metafile = true
+
+[[files]]
+file = "mods/lithosphere.pw.toml"
+hash = "3c1c320f3f64f85c3c7f9575bbbed68d2b5a74ba84437597ebc738da973687e3"
 metafile = true
 
 [[files]]
@@ -1318,6 +1333,11 @@ metafile = true
 [[files]]
 file = "mods/stellarview.pw.toml"
 hash = "bfbae645c9ab19d3e3b5ef5bc0929774462da167f76d2cbcda117b80f9dc55e3"
+metafile = true
+
+[[files]]
+file = "mods/still-life.pw.toml"
+hash = "10abaaacef70467dc09b62aa2f28cc2242be181d3cd9f585d1c0383d38eb87b8"
 metafile = true
 
 [[files]]
