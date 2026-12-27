@@ -66,11 +66,6 @@ hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
 metafile = true
 
 [[files]]
-file = "mods/all-the-ores.pw.toml"
-hash = "f4332122563a867ad859a2f0f62cefd19aab90d5af900dafea62d23f23ae4205"
-metafile = true
-
-[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "82a03261a6006cda13232610752623abf41552203e26309f4e899de8ad87ace4"
 metafile = true
