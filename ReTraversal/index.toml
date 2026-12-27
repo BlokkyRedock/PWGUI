@@ -891,11 +891,6 @@ hash = "1b7b71907887e49c6e8d330308e15cb3945b3474b96059175a2c86af54de2cb5"
 metafile = true
 
 [[files]]
-file = "mods/life-in-the-wilderness.pw.toml"
-hash = "3bdf93272be6b959dd0133b7bd52a276106b0af7ea723cda1082541e7f98dcfb"
-metafile = true
-
-[[files]]
 file = "mods/lithium.pw.toml"
 hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
