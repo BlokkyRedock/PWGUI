@@ -741,16 +741,6 @@ hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
-file = "mods/hephaestus-armory.pw.toml"
-hash = "dde8f318c04860e47ca110987ae0f947fe56630f5dbbf29c864eed7682273122"
-metafile = true
-
-[[files]]
-file = "mods/hephaestus-tools.pw.toml"
-hash = "919258f3056faaf25a0da458f53e7bf886933068eada285ab93ed7b1cd61e305"
-metafile = true
-
-[[files]]
 file = "mods/hexerei.pw.toml"
 hash = "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2"
 metafile = true
@@ -1137,7 +1127,7 @@ metafile = true
 
 [[files]]
 file = "mods/player-animation-library.pw.toml"
-hash = "9210cc54c6ca7d7a74d54b1996963547f8298eb38a96cccb5ec6755be1da7eaa"
+hash = "652ffdf99802d5de1dbf8a82c2d86dc95fe56cf8d6fd51642feb7a17d21e4e3a"
 metafile = true
 
 [[files]]
