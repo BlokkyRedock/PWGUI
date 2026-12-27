@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.2.6"
-description = "removed nervous UI and transgender trains (NOT transphobia)"
+version = "2.3.0"
+description = "various mods"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "27608393f16b827dcb9afb9eb25d5db7ea8ec36f06660456804d31b6c1fc8ab0"
+hash = "902f042caff6fdbeccceedb38fc64fae6839abd52ca30bcfe54a2b788df986e8"
 
 [versions]
 minecraft = "1.21.1"

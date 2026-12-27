@@ -556,6 +556,11 @@ hash = "1dc50b5ec232dd762c4237b410e7e84c9febc2f03fda6147c204cea7ef76def6"
 metafile = true
 
 [[files]]
+file = "mods/elysium-api.pw.toml"
+hash = "320e38a0bb24767b93473c7d6c969c8ed4e3bf014d7db36a74ad646504ed16ce"
+metafile = true
+
+[[files]]
 file = "mods/elytra-bonk.pw.toml"
 hash = "e01caacdd4febf02c4f7ebd045c0ba0c497b045befc0f7c17a23ad32b05c1a2b"
 metafile = true
@@ -771,6 +776,11 @@ hash = "860ffc3e1d43cfbba518fc1db00c99da187ce353301da4ad5f381181fbaef932"
 metafile = true
 
 [[files]]
+file = "mods/ingeniumapi.pw.toml"
+hash = "f90ec6622af5b4549f08935e6f19c9ad8aa19c36ca7b4ff073034c14eb268f32"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
@@ -783,6 +793,16 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jadens-nether-expansion-delight.pw.toml"
+hash = "1fe74f16e586aed2a2f679a295fb6b64bbb2c0981599746a27409e290555d1fe"
+metafile = true
+
+[[files]]
+file = "mods/jadens-nether-expansion.pw.toml"
+hash = "158d6b6f19d486d49b989eca3797078e24c093fc75004c13a4c71e3dbdf9d7f2"
 metafile = true
 
 [[files]]
@@ -861,8 +881,18 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/living-wind.pw.toml"
+hash = "d07b45760beb77c71e8046576a8fbbb153920a71249042c39f7dd530fd271d1f"
+metafile = true
+
+[[files]]
 file = "mods/loconautics.pw.toml"
 hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
+metafile = true
+
+[[files]]
+file = "mods/lodestonelib.pw.toml"
+hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
 metafile = true
 
 [[files]]
@@ -1051,6 +1081,11 @@ hash = "7bf7c8369bd28212a1e294c60310ccb72f1eb773630970e6ab106ae666766cd3"
 metafile = true
 
 [[files]]
+file = "mods/oldcannons.pw.toml"
+hash = "251fc156742e012c5b2951a279b1cd4fd9abf6488e194adc25ce1e0c2eb2c7ec"
+metafile = true
+
+[[files]]
 file = "mods/only-excavators.pw.toml"
 hash = "982281e7809bc21ee6ccccffb72acc6961c25e63b1246ab5acaf0398db28b0a1"
 metafile = true
@@ -1073,6 +1108,11 @@ metafile = true
 [[files]]
 file = "mods/pet-cemetery.pw.toml"
 hash = "f54003416e887882952b9a07e339829362c2c597ccd2d651c0a03d2120fb8a3a"
+metafile = true
+
+[[files]]
+file = "mods/petrichor-rain-storms.pw.toml"
+hash = "47498583a7789d5d3fbc15dc49e05ade4cb311f89eb26fc6c6ffc8ee0e6156ac"
 metafile = true
 
 [[files]]
@@ -1188,6 +1228,11 @@ metafile = true
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "3a181c58191972f82c8d5b4f364d206da330acccc0fc4d3a4706d791e3cff7b1"
+metafile = true
+
+[[files]]
+file = "mods/shippy-ships.pw.toml"
+hash = "84a8915525ca7d12c633db478c1970d4a170c764754ca187dce0be3a4dc396e9"
 metafile = true
 
 [[files]]
@@ -1311,6 +1356,11 @@ hash = "502c689b1dca006d10774a6aa80c60d8a121abbce1b3f4d20167ace62d2d64da"
 metafile = true
 
 [[files]]
+file = "mods/the-beyond.pw.toml"
+hash = "75e9f36f23f4c82685c030ff3e66bc22cb8afcfcb0e07ca01fe8929836c9aa4f"
+metafile = true
+
+[[files]]
 file = "mods/the-roads-more-travelled.pw.toml"
 hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
 metafile = true
@@ -1333,6 +1383,16 @@ metafile = true
 [[files]]
 file = "mods/unlocked-typing.pw.toml"
 hash = "cb116f50f58b0b2e81e7e498d8e14d356b02659a2f90d026fba13a71cc0943dd"
+metafile = true
+
+[[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "1344b46914dea0cb230ff44cf99b3cada2fe1c368c9096ec36272afab1ef84ad"
+metafile = true
+
+[[files]]
+file = "mods/veil.pw.toml"
+hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
 metafile = true
 
 [[files]]
@@ -1378,6 +1438,11 @@ metafile = true
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
+metafile = true
+
+[[files]]
+file = "mods/windy-configurable.pw.toml"
+hash = "e9b121ef8ff6415c681da3657171ae55714eb96cde803be07c934e37dd684d4e"
 metafile = true
 
 [[files]]

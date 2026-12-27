@@ -1,0 +1,13 @@
+name = "Old Cannons"
+filename = "oldcannons-1.0.3.5-NEOFORGE-MC-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TDm1EbDQ/versions/4zunDKvH/oldcannons-1.0.3.5-NEOFORGE-MC-1.21.1.jar"
+hash-format = "sha512"
+hash = "bd2751a470185e50db2546cd5c666c2c7ced8cd37293798b4f616e04e5569222b3e4c3a05ea6a4d0d69492408ca07054f029efc57133796335a880b730f4fa8d"
+
+[update]
+[update.modrinth]
+mod-id = "TDm1EbDQ"
+version = "4zunDKvH"
