@@ -1,0 +1,13 @@
+name = "All The Ores"
+filename = "all-the-ores-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NAludpU5/versions/fZUm8EWX/all-the-ores-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "04fab40fd7b6f5d4b81c57f97009b13d630de638b492443a196b82f944237550b519eb365cf2d03526701c64ac5eb11cdab54f9a65a100cf9b4fca595c002be4"
+
+[update]
+[update.modrinth]
+mod-id = "NAludpU5"
+version = "fZUm8EWX"

@@ -1,0 +1,13 @@
+name = "Hephaestus Armory"
+filename = "hephaestus_armory-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2b1f717e97fc8c005cbf799aa95738a2e93e074"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10401423
+project-id = 1866774

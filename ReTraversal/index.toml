@@ -66,6 +66,11 @@ hash = "035d27b4ea4da57db6cb1b2999c5ee2017737310811f86fb29f80526718b05fc"
 metafile = true
 
 [[files]]
+file = "mods/all-the-ores.pw.toml"
+hash = "f4332122563a867ad859a2f0f62cefd19aab90d5af900dafea62d23f23ae4205"
+metafile = true
+
+[[files]]
 file = "mods/alternate-current.pw.toml"
 hash = "82a03261a6006cda13232610752623abf41552203e26309f4e899de8ad87ace4"
 metafile = true
@@ -411,11 +416,6 @@ hash = "e61d1d5d5c4681911e193c92cd6acf4c34dd8195b7a8d29d79618586f518c77a"
 metafile = true
 
 [[files]]
-file = "mods/create-aeronautics-mekanism-compatibility.pw.toml"
-hash = "ee6117ffe4f55e4d01eae338487ec52295ab6703d82809ce56fd76c8c1e4e3a9"
-metafile = true
-
-[[files]]
 file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
 hash = "1283aeb6a6a1c29a5918929e0865f02b21a05bd082977b48bfb8c2f599e1f62b"
 metafile = true
@@ -738,6 +738,16 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
+file = "mods/hephaestus-armory.pw.toml"
+hash = "dde8f318c04860e47ca110987ae0f947fe56630f5dbbf29c864eed7682273122"
+metafile = true
+
+[[files]]
+file = "mods/hephaestus-tools.pw.toml"
+hash = "919258f3056faaf25a0da458f53e7bf886933068eada285ab93ed7b1cd61e305"
 metafile = true
 
 [[files]]
@@ -1131,6 +1141,11 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
+file = "mods/player-animation-library.pw.toml"
+hash = "9210cc54c6ca7d7a74d54b1996963547f8298eb38a96cccb5ec6755be1da7eaa"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
@@ -1373,6 +1388,11 @@ metafile = true
 [[files]]
 file = "mods/the-roads-more-travelled.pw.toml"
 hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
+metafile = true
+
+[[files]]
+file = "mods/titam-library.pw.toml"
+hash = "afddeef4bb73abc822c164360cb6c45d9e44157f3d43ac2adfd6650d895a9911"
 metafile = true
 
 [[files]]

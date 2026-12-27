@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.4"
-description = "terraingen upgrade?"
+version = "2.4.1"
+description = "tools"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9f36e7b69b6c1f08f0b6a4c4b8b8403f4d1c5fe0f6b35f669d08bdd9ab8f8887"
+hash = "ea328f158f48e989bf422b990ac944d44584b59b4a2d2659b343a3c621147641"
 
 [versions]
 minecraft = "1.21.1"
