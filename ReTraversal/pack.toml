@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.2.3"
-description = "debonkeded"
+version = "2.2.4"
+description = "debonkededed"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4675e204962877f128db5cac3435ab98632c44b7d355fc8ff281151e4a32dc0a"
+hash = "388e59c4b643040638d00eef3627e33a07a392c9b51a5028521f8599bf810df5"
 
 [versions]
 minecraft = "1.21.1"

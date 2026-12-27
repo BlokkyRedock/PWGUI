@@ -1341,16 +1341,6 @@ hash = "cb116f50f58b0b2e81e7e498d8e14d356b02659a2f90d026fba13a71cc0943dd"
 metafile = true
 
 [[files]]
-file = "mods/veil-bonk.pw.toml"
-hash = "1344b46914dea0cb230ff44cf99b3cada2fe1c368c9096ec36272afab1ef84ad"
-metafile = true
-
-[[files]]
-file = "mods/veil.pw.toml"
-hash = "174f14f91b030aa3aeb7e722e458276518b89c81dca8899c11e8899ceb166cac"
-metafile = true
-
-[[files]]
 file = "mods/via-romana.pw.toml"
 hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
 metafile = true
