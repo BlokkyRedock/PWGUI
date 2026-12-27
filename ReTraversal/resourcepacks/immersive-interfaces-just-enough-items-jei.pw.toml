@@ -1,0 +1,13 @@
+name = "Immersive Interfaces - Just Enough Items (JEI)"
+filename = "§6Immersive_Interfaces_JEI.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LsvyKovD/versions/5bWFAfSy/%C2%A76Immersive_Interfaces_JEI.zip"
+hash-format = "sha512"
+hash = "55fdc6cf40e2159c19ee7099815279b34395d8582fdcde71acfbc4ab912a241b84d5fdd952c3a5b9877fba91f9c198104127283ab54016fc67028dd0091c7661"
+
+[update]
+[update.modrinth]
+mod-id = "LsvyKovD"
+version = "5bWFAfSy"

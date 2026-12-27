@@ -476,11 +476,6 @@ hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
 metafile = true
 
 [[files]]
-file = "mods/create-transcontinental.pw.toml"
-hash = "607ae25240feec6fe72c583f11d23879a24573dada59c31cb8202f8fc678c9b6"
-metafile = true
-
-[[files]]
 file = "mods/create.pw.toml"
 hash = "dcaf5f2e28db0b9a127d0167456832341045ddc9aec058c3d9fcf53f618d2404"
 metafile = true
@@ -773,11 +768,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-armors.pw.toml"
 hash = "860ffc3e1d43cfbba518fc1db00c99da187ce353301da4ad5f381181fbaef932"
-metafile = true
-
-[[files]]
-file = "mods/immersive-ui.pw.toml"
-hash = "4a5e7ba2003a7c5df99905c4952c43e011f7b29a7fad9e20457a76a72e92fde2"
 metafile = true
 
 [[files]]
@@ -1466,13 +1456,23 @@ hash = "1e34347e78a18e3d1b25969a841d78ea61ab4380cc1bb87899b0ad5ab0b7e788"
 metafile = true
 
 [[files]]
+file = "resourcepacks/immersive-interfaces-farmers-delight.pw.toml"
+hash = "4f70b366dbd77dcf95894fbc6086e33ce2b7ba25664715ba36f93f898ed93143"
+metafile = true
+
+[[files]]
+file = "resourcepacks/immersive-interfaces-just-enough-items-jei.pw.toml"
+hash = "9dc8850cc343a19bf6af0038eacc9f4418bc78b55515cb32f4ce7a6a7dcd7d00"
+metafile = true
+
+[[files]]
 file = "resourcepacks/immersive-ui-watut.pw.toml"
 hash = "abda19214858dcc87eee9d577b053327a82986e69f8e424b4891a2b8808eb371"
 metafile = true
 
 [[files]]
 file = "resourcepacks/shrimps-immersive-interfaces.pw.toml"
-hash = "a68aab75f0fcd48ede3065395e8315b4f4219bf36f4eb14d5a8fd73f56fade3c"
+hash = "2a534c5e60fd3238904302ec5369d8978b15d55c54743d9ee10bce3795b072a4"
 metafile = true
 
 [[files]]
