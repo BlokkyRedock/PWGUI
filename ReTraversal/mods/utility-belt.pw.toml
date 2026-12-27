@@ -1,0 +1,13 @@
+name = "Utility Belt"
+filename = "utility-belt-neoforge-3.0.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9ewe2JHJ/versions/TEDIWQah/utility-belt-neoforge-3.0.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "5395ee66e2b1efd621c64addfad01254c42b4de05f33d8329f5357326dcd642c856fc727318fc8d56ddd6dcad94bd98b949d6ac986fe691589adc0612d5b51cc"
+
+[update]
+[update.modrinth]
+mod-id = "9ewe2JHJ"
+version = "TEDIWQah"

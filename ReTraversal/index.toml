@@ -806,6 +806,11 @@ hash = "158d6b6f19d486d49b989eca3797078e24c093fc75004c13a4c71e3dbdf9d7f2"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "750f4b552490779af147a9c70a558ab2aa1cbfd8331d5ad69efefa099854dfae"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
@@ -1383,6 +1388,11 @@ metafile = true
 [[files]]
 file = "mods/unlocked-typing.pw.toml"
 hash = "cb116f50f58b0b2e81e7e498d8e14d356b02659a2f90d026fba13a71cc0943dd"
+metafile = true
+
+[[files]]
+file = "mods/utility-belt.pw.toml"
+hash = "3c8e73f348e64657b671e36ec44ec52299ebec612acdfba8b10315cf3d475dc4"
 metafile = true
 
 [[files]]
