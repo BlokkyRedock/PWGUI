@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.4.1"
-description = "tools"
+version = "2.4.2"
+description = "Cosmetic Armor"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "be186ca32f5044f6fccd5d9b9e5bb1d08424ddd67a47737dee470a4b8c9ee094"
+hash = "54b4b73757e560e9537335b03e4b136c0818fb392ddc672743925416a64ee1dc"
 
 [versions]
 minecraft = "1.21.1"
