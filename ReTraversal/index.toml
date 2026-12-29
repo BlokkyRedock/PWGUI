@@ -276,11 +276,6 @@ hash = "832ae71a5875a04b060507c412fe31c7ad3af7d3d3ee1ec8f204d300fc7a4b71"
 metafile = true
 
 [[files]]
-file = "mods/citadel.pw.toml"
-hash = "74e817fb0fa9e1ff1ef2aa0e742bdd2504a40c02ab72dc1d5c671d20444cb037"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
 metafile = true
@@ -488,6 +483,11 @@ metafile = true
 [[files]]
 file = "mods/create-railways-navigator.pw.toml"
 hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "6dc285a3a4fe5b9c55fcbd8fe236f48e02bea012e460c46bd472ad254345587c"
 metafile = true
 
 [[files]]
@@ -1113,6 +1113,11 @@ metafile = true
 [[files]]
 file = "mods/owo-lib.pw.toml"
 hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
+metafile = true
+
+[[files]]
+file = "mods/paradise_simulation.pw.toml"
+hash = "5f048f21252b49b21cb6ae9de85ced8084e5f0bb4e5106384c9a7f394e394aeb"
 metafile = true
 
 [[files]]
