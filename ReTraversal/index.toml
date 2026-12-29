@@ -1256,11 +1256,6 @@ hash = "ac2a954665cbb2e65664ec64fe032e5235ac292ef1f3a877f4900a1b893894af"
 metafile = true
 
 [[files]]
-file = "mods/selene.pw.toml"
-hash = "37762fcee0c02bbe9918df4b99df7b97be216ca7e30cbe0db02d11e3707fc709"
-metafile = true
-
-[[files]]
 file = "mods/sgjourney.pw.toml"
 hash = "ba11373ad0cda0bcdaad2376d526f4604015adbde4c305536efcb1aa00035368"
 metafile = true
