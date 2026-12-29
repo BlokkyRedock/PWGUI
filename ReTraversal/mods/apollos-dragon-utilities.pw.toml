@@ -1,0 +1,13 @@
+name = "Book of Dragons: Apollo's Dragon Utilities"
+filename = "DragonUtilities-1.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2ee89084d1cfac88e01b0f4524805ffb1814ac8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10699316
+project-id = 1874494

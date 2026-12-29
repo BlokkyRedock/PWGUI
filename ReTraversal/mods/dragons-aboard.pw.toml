@@ -1,0 +1,13 @@
+name = "Dragons Aboard"
+filename = "dragonsaboard_v2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7a16d4667ab5b0cd5b844760af15cf3639ff3588"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638432
+project-id = 1808829

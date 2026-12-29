@@ -86,6 +86,11 @@ hash = "84db28b3b943db1569b4e65f2fa63ba9a6963e4f8f5887f5321eca4be7faa09a"
 metafile = true
 
 [[files]]
+file = "mods/apollos-dragon-utilities.pw.toml"
+hash = "bbcc255f7d5cc6361741442083e3d565535a466b4e7190214f13d3753c82942e"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -568,6 +573,11 @@ metafile = true
 [[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "98671b93b7875689a3ace6384a4f31da224ae890dd5f38e4335760397907fab9"
+metafile = true
+
+[[files]]
+file = "mods/dragons-aboard.pw.toml"
+hash = "209416c0fecc3a10ddf0d84aa7ca79987e6314596c0f8d4270ce494dcb1a21c8"
 metafile = true
 
 [[files]]
@@ -1251,6 +1261,11 @@ hash = "ac2a954665cbb2e65664ec64fe032e5235ac292ef1f3a877f4900a1b893894af"
 metafile = true
 
 [[files]]
+file = "mods/selene.pw.toml"
+hash = "37762fcee0c02bbe9918df4b99df7b97be216ca7e30cbe0db02d11e3707fc709"
+metafile = true
+
+[[files]]
 file = "mods/sgjourney.pw.toml"
 hash = "ba11373ad0cda0bcdaad2376d526f4604015adbde4c305536efcb1aa00035368"
 metafile = true
@@ -1443,6 +1458,11 @@ metafile = true
 [[files]]
 file = "mods/via-romana.pw.toml"
 hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
+metafile = true
+
+[[files]]
+file = "mods/vista-advanced-player.pw.toml"
+hash = "1608d2db78124da4a7ff2f26e0946770fe577ca3f31895d79c95fa1ac2be497d"
 metafile = true
 
 [[files]]
