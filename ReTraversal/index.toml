@@ -1036,11 +1036,6 @@ hash = "2ee5f4435c1ddb6cd30eea29a9dfac61b45d4fdc7c17e724b0674042118d2cbd"
 metafile = true
 
 [[files]]
-file = "mods/moonlight.pw.toml"
-hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
-metafile = true
-
-[[files]]
 file = "mods/more-bows-and-arrows.pw.toml"
 hash = "9fad8af8fc3082a972f371a119f873a1950a02f2bb026dac4153bcb0f3b1bce0"
 metafile = true
