@@ -86,11 +86,6 @@ hash = "84db28b3b943db1569b4e65f2fa63ba9a6963e4f8f5887f5321eca4be7faa09a"
 metafile = true
 
 [[files]]
-file = "mods/apollos-dragon-utilities.pw.toml"
-hash = "bbcc255f7d5cc6361741442083e3d565535a466b4e7190214f13d3753c82942e"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
