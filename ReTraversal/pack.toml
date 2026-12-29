@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.4.6"
-description = "rats, blahaj, and weavers paradise"
+version = "2.4.8"
+description = "ratfix"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d133b4a9664436c9c71eba40c5e8d78128d7ef5404917c388f9a2907e5f6a3e9"
+hash = "1a42c904067ff556582c93a4804e16d1789d990e58c1b081927f4b70908d6e00"
 
 [versions]
 minecraft = "1.21.1"
