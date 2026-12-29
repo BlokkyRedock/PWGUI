@@ -1,0 +1,13 @@
+name = "Rats: Reborn"
+filename = "Rats Reborn-1.21.1-9.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e2342278c018d24edacae5b82517e5383b965eb9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8163767
+project-id = 1557423

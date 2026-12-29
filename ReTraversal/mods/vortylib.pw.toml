@@ -1,0 +1,13 @@
+name = "VortyLib"
+filename = "vortylib-neoforge-1.3.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8yPMyGv5/versions/PD7RaVgo/vortylib-neoforge-1.3.5.jar"
+hash-format = "sha512"
+hash = "2d9b78dcce079311ed9df200131a229bdea584e41b120912dcec42d7dc7d1701d130c819cf507b739186e53c194ac7a2db451e15f5421a3c98c5e97456766004"
+
+[update]
+[update.modrinth]
+mod-id = "8yPMyGv5"
+version = "PD7RaVgo"

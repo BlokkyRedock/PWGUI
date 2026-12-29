@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.4.2"
-description = "Cosmetic Armor"
+version = "2.4.5"
+description = "rats, blahaj, and weavers paradise"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "97fe7573bdde5272e48f5588228b3d7d632694a7c577d5d78cf6c5222bc0f905"
+hash = "8833463e0f6b19d4d68a1e9be7fe0c3534e6bb94471ff9e9f5ef3949516123c8"
 
 [versions]
 minecraft = "1.21.1"
