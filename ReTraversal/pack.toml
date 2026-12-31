@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.5.6.6.1"
+version = "2.5.6.6"
 description = "Dragons aboard, vista advanced"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9c9b325f77b1ee0c5b41414e1d6dd52727d912c5e5cdb70b6e0f4031b0625b46"
+hash = "26051bd0101c246d2508684cea85ec9a1296b997c4e8b62414dd6f5938cffda1"
 
 [versions]
 minecraft = "1.21.1"
