@@ -1451,6 +1451,11 @@ hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
 metafile = true
 
 [[files]]
+file = "mods/vista-advanced-player.pw.toml"
+hash = "1608d2db78124da4a7ff2f26e0946770fe577ca3f31895d79c95fa1ac2be497d"
+metafile = true
+
+[[files]]
 file = "mods/vista-all-the-cassettes.pw.toml"
 hash = "80d848b00995a2010a583bf6608d82a989319839fddafd877b086ab766f55416"
 metafile = true
