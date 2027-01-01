@@ -1626,6 +1626,11 @@ hash = "f8af1feb0a3b6bbd03d1f7fc564861d4c54d0e46d80f92479d52db43ab0003cf"
 metafile = true
 
 [[files]]
+file = "shaderpacks/parhelion.pw.toml"
+hash = "f9d2ec35cf8de1918dd31d026b4216c6f34f1a9a3f70fe78d2c5a1ca76b51be2"
+metafile = true
+
+[[files]]
 file = "shaderpacks/photon-shader.pw.toml"
 hash = "b6efdf2fc953d544530424ce279a0feb78248e0c365e464ec8bb5803278fa71a"
 metafile = true

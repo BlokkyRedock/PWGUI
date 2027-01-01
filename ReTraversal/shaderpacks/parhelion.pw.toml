@@ -1,0 +1,15 @@
+name = "Parhelion"
+side = "both"
+filename = "Parhelion-0.5.zip"
+
+[update.modrinth]
+mod-id = "qTyRpMMN"
+version = "Z7e9CI2D"
+
+[download]
+hash-format = "sha512"
+url = "https://cdn.modrinth.com/data/qTyRpMMN/versions/Z7e9CI2D/Parhelion-0.5.zip"
+hash = "885594080194d725e964a5cec646fa2e52b361d4edb1c88677ad4007216473e0078fa39728584377d6c63641a85212de3fc13d83f39a96a18a14638b80170cf8"
+
+[option]
+optional = true
