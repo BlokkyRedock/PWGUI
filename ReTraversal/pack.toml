@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.5.8"
-description = "chalk, living skies, dungeons and towns"
+version = "2.6"
+description = "Railways, mazon's almanac, dragon utils, living skies, weather, dungeons, towns, chalk"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e8f110c2944ccaba537f38b792213da920b59e8a1fef54d01479217f94bf4ce2"
+hash = "e986745d2ba9d63c9052b8cf3a7b73f5a736657e03e41e7e40bfa9179f23b8f9"
 
 [versions]
 minecraft = "1.21.1"

@@ -306,11 +306,6 @@ hash = "ea90ecdd3906af5a4707df5ae1ad368ffb8fb627d59bad86f5ca58f7eaa696ea"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-living-skies.pw.toml"
-hash = "8e15663b89de9de944a43d98ca752774e6732ab204c7d5e2b2377fda4f0ceeae"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
 hash = "12b3c670c0edac54c72454005459693bc1f6ca6ee540397b73c053e981046b40"
 metafile = true
@@ -476,6 +471,11 @@ hash = "eb189bb99bf89a6468090836a2323339d352f0b2e0a61944f6d23d072fe22ae7"
 metafile = true
 
 [[files]]
+file = "mods/create-infinite-railways.pw.toml"
+hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
+metafile = true
+
+[[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "157b009cd9b2a7f55f2b7d0abdc2f9f7d49eade208a786c71cc6d2f8430bba4a"
 metafile = true
@@ -503,11 +503,6 @@ metafile = true
 [[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "6dc285a3a4fe5b9c55fcbd8fe236f48e02bea012e460c46bd472ad254345587c"
-metafile = true
-
-[[files]]
-file = "mods/create-transcontinental.pw.toml"
-hash = "607ae25240feec6fe72c583f11d23879a24573dada59c31cb8202f8fc678c9b6"
 metafile = true
 
 [[files]]
@@ -1213,6 +1208,11 @@ metafile = true
 [[files]]
 file = "mods/quark.pw.toml"
 hash = "d132ec4799c929466c439349bdbbefcda8fcd75cc2f67c430b87a604ccbcfa42"
+metafile = true
+
+[[files]]
+file = "mods/railways-untold.pw.toml"
+hash = "7637c32bb60715fa842c97cd0ab6b6ebdc92a572e0585c4ef444a97376fa2e6b"
 metafile = true
 
 [[files]]
