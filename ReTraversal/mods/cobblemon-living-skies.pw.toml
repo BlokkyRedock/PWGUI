@@ -1,0 +1,13 @@
+name = "Cobblemon: Living Skies"
+filename = "Cobblemon-Living-Skies-1.34.6-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d716a398d6b035e634393c3987f261b5d7d3fde4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10697131
+project-id = 1914717
