@@ -1,0 +1,13 @@
+name = "Book of Dragons: Mazon's Almanac"
+filename = "bodaddon-0.6.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23bd64af2eccb01302bc6effc2857d744e5eeac2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10689746
+project-id = 1815279

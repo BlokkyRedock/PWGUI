@@ -201,6 +201,11 @@ hash = "4f335f04d67f9792efb4bd5aa16dae10e00901935922916f69a0cbc11737cb72"
 metafile = true
 
 [[files]]
+file = "mods/book-of-dragons-mazons-almanac.pw.toml"
+hash = "8ea9a058ab7127ae7ee797bc48be1a2c8827c1f8547964e4667d68ffc21f95b3"
+metafile = true
+
+[[files]]
 file = "mods/book-of-dragons.pw.toml"
 hash = "a59a0521db7eaf5b8b019567f32a37338701235e470725dbf49d5376627d2577"
 metafile = true
