@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.5.6.6.1"
-description = "Dragons aboard, vista advanced"
+version = "2.5.8"
+description = "chalk, living skies, dungeons and towns"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c2eea69e62a67eeb44c6b3922bafdbe54cc500a60415b807f7eb6a3a9def9943"
+hash = "e8f110c2944ccaba537f38b792213da920b59e8a1fef54d01479217f94bf4ce2"
 
 [versions]
 minecraft = "1.21.1"

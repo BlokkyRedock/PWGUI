@@ -501,11 +501,6 @@ hash = "7b93c5bccdde48fd52022ea2fa1dc9e3d08de2864e0744a4f3bcda17e6c0de8e"
 metafile = true
 
 [[files]]
-file = "mods/create-riftborne.pw.toml"
-hash = "1a6e943af354e7fed1060ed9b6c8b45f3fc48c62bb33d66eee0f447f418d4eda"
-metafile = true
-
-[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "6dc285a3a4fe5b9c55fcbd8fe236f48e02bea012e460c46bd472ad254345587c"
 metafile = true
