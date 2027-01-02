@@ -781,11 +781,6 @@ hash = "bd496127dfae8939188c1eb6d6e77930a2f89514308169abed5d27a7b3199ac2"
 metafile = true
 
 [[files]]
-file = "mods/horde-moon-2.pw.toml"
-hash = "7ae5b74d71f05ead5be1b9ce6512f541fd4ef49440816b8518b2f1000a91e4b3"
-metafile = true
-
-[[files]]
 file = "mods/horsingaround.pw.toml"
 hash = "cbb91a43d9662f5802f5a4bc4cbb427242c05249c733162dcb1793f00a6cd9ac"
 metafile = true

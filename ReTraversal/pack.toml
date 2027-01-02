@@ -1,13 +1,13 @@
 name = "Traversal Redock"
 author = "PWGUI"
-version = "2.6"
-description = "Railways, mazon's almanac, dragon utils, living skies, weather, dungeons, towns, chalk"
+version = "2.6.1"
+description = "removed horde moons"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "bf74861484edefb28b9a311804a00b09c09aa3270f2e898d43592904167a3857"
+hash = "a65a59a99bd8585e810cbd2323dda9b856838fabd14e64ef3d42dc0fbc9a0030"
 
 [versions]
 minecraft = "1.21.1"
